@@ -1,0 +1,19 @@
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.*
+!.env.example
+
+# Tauri / Rust
+src-tauri/target/
+src-tauri/gen/
+
+# WorkBuddy 内部目录
+.workbuddy/
+
+# 杂项
+*.log
+.DS_Store
+Thumbs.db
